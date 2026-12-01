@@ -9,28 +9,8 @@ languages:
   en:
     locale: en
     label: English
-    contentDir: content/en
+    contentDir: content
     weight: 1
-  nl:
-    locale: nl
-    label: Nederlands
-    contentDir: content/nl
-    weight: 2
-  de:
-    locale: de
-    label: Deutsch
-    contentDir: content/de
-    weight: 3
-  cs:
-    locale: cs
-    label: Čeština
-    contentDir: content/cs
-    weight: 4
-  ko:
-    locale: ko
-    label: 한국어
-    contentDir: content/ko
-    weight: 5
 
 params:
   sections:
